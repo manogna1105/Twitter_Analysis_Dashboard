@@ -1,4 +1,4 @@
-# Twitter_Analysis_Dashboard
+# Twitter_Analytics_Dashboard
 ## 📌 Overview
 
 This dashboard provides a comprehensive analysis of Twitter activity, focusing on tweet performance, user engagement, and content reach over time. It helps identify trends, optimize posting strategies, and understand audience interaction.
